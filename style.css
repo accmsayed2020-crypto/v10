@@ -1,0 +1,28 @@
+.super{
+    display: flex;
+    padding: 90px 110px;
+    margin-left: 30px;
+}
+.super-text h3{
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.super-text p{
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: rgba(173, 113, 2, 0.889);
+}
+.button{
+      background-color: chartreuse;
+      padding: 10px 15px;
+      margin: 20px;
+      border-radius: 8px;
+      cursor: pointer;
+}
+.button:hover{
+    background-color: blue;
+    color: aqua;
+}
+.img{
+      margin-left: 35%;
+}
